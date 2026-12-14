@@ -1,0 +1,9 @@
+{
+    "name": "ana/bilheteria-online",
+    "description": "Sistema de bilheteria",
+    "type": "project",
+    "require": {},
+    "require-dev": {
+        "phpunit/phpunit": "^13.0"
+    }
+}
