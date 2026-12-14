@@ -1,0 +1,3 @@
+<?php
+
+print 'Teste Bilheteria';
